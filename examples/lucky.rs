@@ -1,7 +1,7 @@
 use core::f64::consts::PI;
 
-use sotte::{ImageRenderer, Material, SceneBuilder, SphereBuilder, TriangleMeshBuilder};
-use sotte::{RenderConfig, SceneConfig, render_config, scene_config};
+use tesot::{ImageRenderer, Material, SceneBuilder, SphereBuilder, TriangleMeshBuilder};
+use tesot::{RenderConfig, SceneConfig, render_config, scene_config};
 
 render_config!(RConf, width: 1024, height: 1024, samples: 100);
 scene_config!(SConf);

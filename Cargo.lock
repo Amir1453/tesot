@@ -622,17 +622,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
-name = "sotte"
-version = "0.1.0"
-dependencies = [
- "criterion",
- "fastrand",
- "image",
- "rayon",
- "tobj",
-]
-
-[[package]]
 name = "syn"
 version = "2.0.117"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -641,6 +630,17 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
+]
+
+[[package]]
+name = "tesot"
+version = "0.1.0"
+dependencies = [
+ "criterion",
+ "fastrand",
+ "image",
+ "rayon",
+ "tobj",
 ]
 
 [[package]]
